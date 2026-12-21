@@ -3,29 +3,206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Textile Empire · Destek / Support</title>
-<link rel="stylesheet" href="style.css">
+<title>Textile Empire · Tekstil imparatorluğunu kur · Vanto Games</title>
+<meta name="description" content="Textile Empire: Denizli'de küçük bir atölyeyle başla, pazarlıkla sipariş kap, fabrikanı kur, ihalelerde yarış ve holdingini dünyaya taşı. iOS ve Android için Vanto Games'ten.">
+<meta name="theme-color" content="#0c0f16">
+<meta property="og:title" content="Textile Empire · Tekstil imparatorluğunu kur">
+<meta property="og:description" content="Küçük bir atölyeden tekstil holdingine. Pazarlık et, üret, ihaleleri kazan.">
+<meta property="og:image" content="https://vantogames.com/img/makara.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
 </head>
-<body>
-<main>
-<h1>Textile Empire</h1>
-<p class="meta">Tekstil imparatorluğunu kur · Build your textile empire</p>
+<body class="home">
 
-<h2>Destek</h2>
-<p>Soru, hata ya da öneri için: <strong><a href="mailto:contact@vantogames.com">contact@vantogames.com</a></strong>. E-postaya cihaz modelini, oyun sürümünü (Ayarlar ekranının altında) ve varsa arkadaş kodunu yaz.</p>
-<ul>
-<li><a href="gizlilik.html">Gizlilik politikası</a></li>
-<li><a href="hesap-silme.html">Hesap ve veri silme</a></li>
-</ul>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="img/icon.webp" alt="" width="36" height="36"><span>Textile Empire</span></a>
+  <nav>
+    <a href="#oyun" data-en="The game">Oyun</a>
+    <a href="#galeri" data-en="Gallery">Galeri</a>
+    <a href="#destek" data-en="Support">Destek</a>
+    <button class="lang-btn" id="langBtn" type="button" aria-label="Dil / Language">EN</button>
+  </nav>
+</header>
 
-<h2 lang="en">Support</h2>
-<p lang="en">Questions, bugs or ideas: <strong><a href="mailto:contact@vantogames.com">contact@vantogames.com</a></strong>. Please include your device model, the game version (bottom of the Settings screen) and your friend code if you have one.</p>
-<ul lang="en">
-<li><a href="privacy.html">Privacy policy</a></li>
-<li><a href="delete-account.html">Delete your account and data</a></li>
-</ul>
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><img src="img/hero.webp" alt=""></div>
+  <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+  <svg class="thread" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f6cf7a" stop-opacity="0"/><stop offset=".2" stop-color="#f6cf7a"/><stop offset="1" stop-color="#d9773b"/></linearGradient></defs>
+    <path id="threadPath" d="M-40 690 C 220 560, 360 820, 600 700 S 980 470, 1180 610 S 1420 760, 1500 560" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-40 690 C 220 560, 360 820, 600 700 S 980 470, 1180 610 S 1420 760, 1500 560" fill="none" stroke="#f6cf7a" stroke-width="2.4" stroke-dasharray="2 14" opacity=".45" class="stitch"/>
+  </svg>
+  <div class="hero-inner">
+    <p class="kicker reveal" data-en="Vanto Games presents">Vanto Games sunar</p>
+    <h1 class="title"><span class="w">Textile</span> <span class="w">Empire</span></h1>
+    <p class="tag reveal" data-en="From a small workshop to a textile empire.">Küçük bir atölyeden tekstil imparatorluğuna.</p>
+    <p class="lead reveal" data-en="Start with a small workshop in Denizli. Haggle for orders, build production lines, win tenders and grow your holding across the world.">Denizli'de küçük bir atölyeyle başla. Siparişleri pazarlıkla kap, hatlarını kur, ihalelerde yarış ve holdingini dünyaya taşı.</p>
+    <div class="stores reveal">
+      <span class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small data-en="Coming soon to">Yakında</small>App Store</span></span>
+      <span class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2zm11 9-2.3-2.4L5 2.3l9.6 8.5zm0 2.4L5 21.7l7.3-6.1 2.3-2.4zm1.2-1.2 3.2-1.8c.9-.5.9-1.9 0-2.4l-2.8-1.6-2.6 2.6 2.2 3.2z"/></svg><span><small data-en="Coming soon to">Yakında</small>Google Play</span></span>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#sayilar" aria-label="Aşağı kaydır"><span></span></a>
+</section>
 
-<footer>Vanto Games</footer>
-</main>
+<section class="stats" id="sayilar">
+  <div class="stat reveal"><b data-count="81">0</b><span data-en="Turkish provinces">il</span></div>
+  <div class="stat reveal"><b data-count="14">0</b><span data-en="countries">ülke</span></div>
+  <div class="stat reveal"><b data-count="30">0</b><span data-en="levels">seviye</span></div>
+  <div class="stat reveal"><b data-count="5">0</b><span data-en="mini games">mini oyun</span></div>
+</section>
+
+<section class="journey" id="oyun">
+  <div class="journey-head reveal">
+    <p class="kicker" data-en="The journey">Yolculuk</p>
+    <h2 data-en="One workshop. One empire.">Bir atölye. Bir imparatorluk.</h2>
+  </div>
+  <div class="journey-grid">
+    <div class="journey-media" aria-hidden="true">
+      <div class="frame">
+        <img src="img/fabrika.webp" alt="" class="on" data-step="0">
+        <img src="img/tr_2_home.webp" alt="" data-step="1" data-lang-src>
+        <img src="img/boya.webp" alt="" data-step="2">
+        <img src="img/tr_4_world.webp" alt="" data-step="3" data-lang-src>
+        <img src="img/kule.webp" alt="" data-step="4">
+        <img src="img/tr_3_design.webp" alt="" data-step="5" data-lang-src>
+      </div>
+      <div class="progress"><i></i></div>
+    </div>
+    <ol class="steps">
+      <li class="step" data-step="0"><span class="num">01</span>
+        <h3 data-en="Build your factory">Fabrikanı kur</h3>
+        <p data-en="Sewing, knitting, weaving, spinning and dyeing lines. Pick machines, hire workers, cut waste and raise quality. Your factory grows in a realistic 3D scene, shift by shift.">Dikiş, örme, dokuma, iplik ve boya hatları. Makine seç, işçi al, fireyi düşür, kaliteyi yükselt. Fabrikan gerçekçi 3B sahnede vardiya vardiya büyür.</p></li>
+      <li class="step" data-step="1"><span class="num">02</span>
+        <h3 data-en="Haggle for every order">Her siparişte pazarlık</h3>
+        <p data-en="Push the price, squeeze the deadline, take the risk. Anger the buyer and the order walks; deliver well and bigger deals follow.">Fiyatı yükselt, termini sıkıştır, riski göze al. Alıcıyı kızdırırsan sipariş gider; iyi teslim edersen ilişki güçlenir, daha büyük işler gelir.</p></li>
+      <li class="step" data-step="2"><span class="num">03</span>
+        <h3 data-en="Own the supply chain">Tedarik zincirini satın al</h3>
+        <p data-en="Spin your own yarn, weave your own fabric, run your own dyehouse. Vertical integration cuts costs and shields you from market swings.">İpliğini kendin eğir, kumaşını kendin doku, boyahaneni kendin kur. Dikey entegrasyonla maliyeti düşür, piyasa dalgalanmalarına karşı korun.</p></li>
+      <li class="step" data-step="3"><span class="num">04</span>
+        <h3 data-en="81 provinces, 14 countries">81 il, 14 ülke</h3>
+        <p data-en="Pick your starting city, each with its own textile specialty. Open new regions, set up export routes and take your holding abroad.">Başlangıç şehrini sen seç; her şehrin kendi tekstil uzmanlığı var. Yeni bölgeler aç, ihracat rotaları kur, holdingini sınırların ötesine taşı.</p></li>
+      <li class="step" data-step="4"><span class="num">05</span>
+        <h3 data-en="Watch your tower rise">Kulen yükselsin</h3>
+        <p data-en="Loans, credit rating, insurance, investments. As your company grows, your headquarters climbs floor by floor over the city.">Kredi, kredi notu, sigorta, yatırımlar. Şirketin büyüdükçe genel müdürlüğün şehrin üstünde kat kat yükselir.</p></li>
+      <li class="step" data-step="5"><span class="num">06</span>
+        <h3 data-en="Launch your own brand">Kendi markanı kur</h3>
+        <p data-en="Research, earn certificates, design collections in your studio: fabric, colour, pattern and logo are your call.">Ar-Ge yap, sertifika al, tasarım stüdyonda koleksiyon hazırla: kumaş, renk, desen ve logo senin seçimin.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="daynight">
+  <div class="dn-head reveal">
+    <p class="kicker" data-en="Day and night">Gece ve gündüz</p>
+    <h2 data-en="Your factory never sleeps">Fabrikan hiç uyumaz</h2>
+    <p class="sub" data-en="The light moves with the clock. Drag to see the same floor at noon and at night. Even while you're away your lines keep running; collect your earnings when you're back.">Işık saatle birlikte döner. Aynı atölyeyi öğlen ve gece görmek için sürükle. Sen yokken de hatların çalışır; döndüğünde kazancını topla.</p>
+  </div>
+  <div class="compare reveal" id="compare" style="--x:50%">
+    <img src="img/gunduz.webp" alt="Atölye gündüz" loading="lazy">
+    <div class="night"><img src="img/gece.webp" alt="Atölye gece" loading="lazy"></div>
+    <div class="handle" aria-hidden="true"><span>☀︎ ☾</span></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Gündüz ve gece karşılaştırması" id="compareRange">
+  </div>
+</section>
+
+<section class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Pazarlık</span><i>✦</i><span>Dikiş</span><i>✦</i><span>Örme</span><i>✦</i><span>Dokuma</span><i>✦</i><span>Boyahane</span><i>✦</i><span>İhale</span><i>✦</i><span>Müzayede</span><i>✦</i><span>İhracat</span><i>✦</i><span>Holding</span><i>✦</i><span>Marka</span><i>✦</i>
+    <span>Pazarlık</span><i>✦</i><span>Dikiş</span><i>✦</i><span>Örme</span><i>✦</i><span>Dokuma</span><i>✦</i><span>Boyahane</span><i>✦</i><span>İhale</span><i>✦</i><span>Müzayede</span><i>✦</i><span>İhracat</span><i>✦</i><span>Holding</span><i>✦</i><span>Marka</span><i>✦</i>
+  </div>
+</section>
+
+<section class="online">
+  <div class="online-text reveal">
+    <p class="kicker" data-en="Online">Çevrim içi</p>
+    <h2 data-en="Outbid real bosses">Gerçek patronlarla yarış</h2>
+    <p data-en="Bid against other players in live tenders and auctions. Add friends, send gifts, form partnerships, chat and climb the season leaderboard.">Canlı ihalelerde ve müzayedelerde diğer oyuncularla teklif yarıştır. Arkadaş ekle, hediye gönder, ortaklık kur, sohbet et ve sezon sıralamasında yüksel.</p>
+    <ul class="ticks">
+      <li data-en="Live tenders and auctions">Canlı ihale ve müzayedeler</li>
+      <li data-en="Partnerships and friends">Ortaklıklar ve arkadaşlar</li>
+      <li data-en="Weekly events and seasons">Haftalık etkinlikler ve sezonlar</li>
+    </ul>
+  </div>
+  <div class="online-media reveal">
+    <img src="img/ihale.webp" alt="İhaleler ekranı" loading="lazy">
+    <div class="bid"><span data-en="New bid">Yeni teklif</span><b>16,3 B $</b></div>
+  </div>
+</section>
+
+<section class="minis">
+  <div class="minis-head reveal">
+    <p class="kicker" data-en="Quick breaks">Kısa molalar</p>
+    <h2 data-en="Five mini games">Beş mini oyun</h2>
+    <p class="sub" data-en="Short skill games that feed back into your factory.">Fabrikana geri dönen kısa beceri oyunları.</p>
+  </div>
+  <div class="cards">
+    <figure class="card reveal"><img src="img/kesim.webp" alt="" loading="lazy"><figcaption data-en="Cutting master">Kesim ustası</figcaption></figure>
+    <figure class="card reveal"><img src="img/hafiza.webp" alt="" loading="lazy"><figcaption data-en="Colour match">Renk eşleştir</figcaption></figure>
+    <figure class="card reveal"><img src="img/ritim.webp" alt="" loading="lazy"><figcaption data-en="Stitch rhythm">Dikiş ritmi</figcaption></figure>
+    <figure class="card reveal"><img src="img/desen.webp" alt="" loading="lazy"><figcaption data-en="Pattern puzzle">Desen tamamla</figcaption></figure>
+  </div>
+  <p class="more reveal" data-en="…and quality control.">…ve kalite kontrol.</p>
+</section>
+
+<section class="gallery" id="galeri">
+  <div class="gallery-head reveal">
+    <p class="kicker" data-en="Gallery">Galeri</p>
+    <h2 data-en="Straight from the game">Doğrudan oyundan</h2>
+  </div>
+  <div class="slider reveal" id="slider">
+    <div class="slides">
+      <figure><img src="img/tr_1_knit.webp" alt="" data-lang-src loading="lazy"><figcaption data-en="Place machines, watch production live">Makineleri yerleştir, üretimi canlı izle</figcaption></figure>
+      <figure><img src="img/tr_2_home.webp" alt="" data-lang-src loading="lazy"><figcaption data-en="Take orders, grow production">Siparişi al, üretimi büyüt</figcaption></figure>
+      <figure><img src="img/tr_3_design.webp" alt="" data-lang-src loading="lazy"><figcaption data-en="Design your own collection">Kendi koleksiyonunu tasarla</figcaption></figure>
+      <figure><img src="img/tr_4_world.webp" alt="" data-lang-src loading="lazy"><figcaption data-en="Open production abroad">Yurt dışında yeni üretim bölgeleri</figcaption></figure>
+      <figure><img src="img/tr_5_tower.webp" alt="" data-lang-src loading="lazy"><figcaption data-en="Your tower rises as you grow">Şirketin büyüdükçe kulen yükselsin</figcaption></figure>
+      <figure><img src="img/tr_6_office.webp" alt="" data-lang-src loading="lazy"><figcaption data-en="Show off your trophies">Patron odası ve kupa vitrini</figcaption></figure>
+      <figure><img src="img/isciler.webp" alt="" loading="lazy"><figcaption data-en="Workers on the floor">Atölyede vardiya</figcaption></figure>
+      <figure><img src="img/forklift.webp" alt="" loading="lazy"><figcaption data-en="Warehouse and logistics">Depo ve lojistik</figcaption></figure>
+      <figure><img src="img/ofis.webp" alt="" loading="lazy"><figcaption data-en="A rainy night at the top">Zirvede yağmurlu bir gece</figcaption></figure>
+    </div>
+    <button class="nav-btn prev" type="button" aria-label="Önceki">‹</button>
+    <button class="nav-btn next" type="button" aria-label="Sonraki">›</button>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-bg" aria-hidden="true"><img src="img/makara.webp" alt="" loading="lazy"></div>
+  <div class="cta-inner reveal">
+    <h2 data-en="Your workshop is waiting.">Atölyen seni bekliyor.</h2>
+    <p data-en="Textile Empire is free to play on iPhone, iPad and Android. Optional in-app purchases and ads.">Textile Empire iPhone, iPad ve Android'de ücretsiz oynanır. İsteğe bağlı uygulama içi satın alma ve reklam içerir.</p>
+    <div class="stores">
+      <span class="store"><span><small data-en="Coming soon to">Yakında</small>App Store</span></span>
+      <span class="store"><span><small data-en="Coming soon to">Yakında</small>Google Play</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="support" id="destek">
+  <div class="support-card reveal">
+    <h2 data-en="Support">Destek</h2>
+    <p data-en="Questions, bugs or ideas: write to us. Please include your device model, the game version (bottom of the Settings screen) and your friend code if you have one.">Soru, hata ya da öneri için bize yaz. E-postaya cihaz modelini, oyun sürümünü (Ayarlar ekranının altında) ve varsa arkadaş kodunu ekle.</p>
+    <a class="mail" href="mailto:contact@vantogames.com">contact@vantogames.com</a>
+    <div class="links">
+      <a href="gizlilik.html" data-en-href="privacy.html" data-en="Privacy policy">Gizlilik politikası</a>
+      <a href="hesap-silme.html" data-en-href="delete-account.html" data-en="Delete your account and data">Hesap ve veri silme</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div><img src="img/icon.webp" alt="" width="28" height="28"> <b>Vanto Games</b></div>
+  <div class="foot-links">
+    <a href="gizlilik.html">Gizlilik</a><a href="privacy.html">Privacy</a><a href="hesap-silme.html">Hesap silme</a><a href="delete-account.html">Delete account</a><a href="mailto:contact@vantogames.com">contact@vantogames.com</a>
+  </div>
+  <small>© 2026 Vanto Games. App Store, Apple'ın; Google Play, Google LLC'nin ticari markasıdır.</small>
+</footer>
+
+<script src="home.js" defer></script>
 </body>
 </html>
